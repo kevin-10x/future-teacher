@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "AI Teacher",
+    "slug": "ai-teacher",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#223D30"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": { "supportsTablet": true, "bundleIdentifier": "com.aiteacher.app" },
+    "android": {
+      "package": "com.aiteacher.app",
+      "adaptiveIcon": { "backgroundColor": "#223D30" }
+    },
+    "web": { "bundler": "metro" }
+  }
+}

@@ -1,0 +1,7 @@
+node_modules/
+.expo/
+.expo-shared/
+web/.cache/
+dist/
+build/
+*.log
